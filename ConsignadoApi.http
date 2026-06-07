@@ -1,0 +1,6 @@
+@ConsignadoApi_HostAddress = http://localhost:5168
+
+GET {{ConsignadoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,2 @@
+wwwroot\index.html
+C:\Users\iu753\source\repos\ConsignadoApi\wwwroot\index.html

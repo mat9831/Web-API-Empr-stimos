@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web API Empréstimos</title>
+
+    <!-- Font -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Style do projeto -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0a2463 0%, #1565c0 50%, #0d47a1 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            text-align: center;
+            color: white;
+            padding: 60px 40px;
+            max-width: 900px;
+        }
+
+        .icon {
+            font-size: 5rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+            opacity: 0.95;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            margin-bottom: 50px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            color: #0a2463;
+            padding: 16px 48px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+
+            .btn:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+                background: #e3f2fd;
+            }
+
+        .info {
+            margin-top: 50px;
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .info-item {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 12px;
+            padding: 20px 30px;
+            min-width: 160px;
+            backdrop-filter: blur(10px);
+        }
+
+        .label {
+            font-size: 0.75rem;
+            opacity: 0.75;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .value {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .status-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #69f0ae;
+            border-radius: 50%;
+            margin-right: 6px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.4;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .icon {
+                font-size: 4rem;
+            }
+
+            .info {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .info-item {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+
+<!-- montagem do corpo -->
+<body>
+
+    <div class="container">
+
+        <div class="icon">
+            <i class="fas fa-landmark"></i>
+        </div>
+
+        <h1>Web API Empréstimos</h1>
+
+        <p class="subtitle">
+            API para gerenciamento de propostas de empréstimo
+        </p>
+
+        <a href="/redoc" class="btn">
+            <i class="fas fa-book-open"></i>
+            Acessar Documentação
+        </a>
+
+        <div class="info">
+
+            <div class="info-item">
+                <div class="label">Status</div>
+                <div class="value">
+                    <span class="status-dot"></span>
+                    Ativa
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="label">Versão</div>
+                <div class="value">v1.0</div>
+            </div>
+
+            <div class="info-item">
+                <div class="label">Endpoints</div>
+                <div class="value">3</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
